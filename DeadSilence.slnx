@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DeadSilence/DeadSilence.vcxproj" Id="8f51dceb-40d1-430c-929b-7db14dac610e" />
+</Solution>
